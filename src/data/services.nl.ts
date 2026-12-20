@@ -530,7 +530,7 @@ We reinigen alle soorten buitenoppervlakken (houten terrassen, betontegels, kass
       },
       {
         step: "03",
-        title: "Hogedrukreiniging",
+        title: "Reinigen onder hoge druk",
         description:
           "De hogedrukspuit gaat over het hele oppervlak met een druk die bij de bekleding past. Olievlekken, barbecueresten en ingebakken vuil worden met een specifiek ontvettingsmiddel behandeld.",
       },
