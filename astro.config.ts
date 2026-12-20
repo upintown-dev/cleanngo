@@ -60,15 +60,13 @@ export default defineConfig({
     "/services-9": "/services",
     "/about-6": "/",
     "/copie-de-politique-de-confidentialité": "/politique-de-confidentialite",
-    // Services discontinued in October 2026 (roofs, facades)
-    "/services/nettoyage-toiture": "/services",
-    "/services/nettoyage-facade": "/services",
-    "/ixelles/nettoyage-toiture": "/services",
-    "/uccle/nettoyage-toiture": "/services",
-    "/waterloo/nettoyage-toiture": "/services",
-    "/woluwe-saint-lambert/nettoyage-toiture": "/services",
-    "/etterbeek/nettoyage-toiture": "/services",
-    "/watermael-boitsfort/nettoyage-toiture": "/services",
+    // Commune roof pages removed in October 2026
+    "/ixelles/nettoyage-toiture": "/services/nettoyage-toiture",
+    "/uccle/nettoyage-toiture": "/services/nettoyage-toiture",
+    "/waterloo/nettoyage-toiture": "/services/nettoyage-toiture",
+    "/woluwe-saint-lambert/nettoyage-toiture": "/services/nettoyage-toiture",
+    "/etterbeek/nettoyage-toiture": "/services/nettoyage-toiture",
+    "/watermael-boitsfort/nettoyage-toiture": "/services/nettoyage-toiture",
     // Residential cleaning replaced by communal areas (October 2026)
     "/services/nettoyage-residentiel": "/services",
   },
