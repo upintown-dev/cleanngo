@@ -29,8 +29,6 @@ export const staticImageAssets: Record<string, ImageMetadata> = {
 // and add an entry to serviceImageAssets.
 import _glassCleaning from "@/assets/images/glass_cleaning.webp";
 import _solarPanel from "@/assets/images/solar_panel.jpg";
-import _facadeCleaning from "@/assets/images/facade_cleaning.jpg";
-import _mossRoof from "@/assets/images/moss_removal_roof.jpg";
 import _houseCleaning from "@/assets/images/house_cleaning.jpg";
 import _postWork from "@/assets/images/post_work.webp";
 import _movingIn from "@/assets/images/move_in_cleaning_service.jpg";
@@ -42,8 +40,6 @@ import _corniere from "@/assets/images/corniere_cleaning.avif";
 export const serviceImageAssets: Record<string, ImageMetadata> = {
   glassCleaning: _glassCleaning,
   solarPanel: _solarPanel,
-  facadeCleaning: _facadeCleaning,
-  demoussage: _mossRoof,
   houseCleaning: _houseCleaning,
   postWork: _postWork,
   movingIn: _movingIn,

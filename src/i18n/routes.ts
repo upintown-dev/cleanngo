@@ -54,8 +54,6 @@ export const serviceSlugs: Record<string, Alternates> = {
     nl: "veranda-reinigen",
     en: "conservatory-cleaning",
   },
-  "nettoyage-facade": { fr: "nettoyage-facade", nl: "gevelreiniging", en: "facade-cleaning" },
-  "nettoyage-toiture": { fr: "nettoyage-toiture", nl: "dakreiniging", en: "roof-cleaning" },
   "nettoyage-parties-communes": {
     fr: "nettoyage-parties-communes",
     nl: "schoonmaak-gemene-delen",
