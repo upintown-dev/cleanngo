@@ -264,10 +264,10 @@ const fr = {
     fallbackH1: (name: string) => `${name} à Bruxelles et périphérie`,
     book: "Réserver",
     allServices: "Tous les services",
-    included: (s: ServiceRef) => `Ce qui est inclus dans notre ${s.name.toLowerCase()}`,
-    learnMore: (s: ServiceRef) => `En savoir plus sur ${s.name.toLowerCase()}`,
+    included: (s: ServiceRef) => `Ce qui est inclus dans ${s.processTitle}`,
+    learnMore: (s: ServiceRef) => `En savoir plus sur ${s.processTitle}`,
     editorialCta: "Vous avez un projet ? On vous répond en 2 heures.",
-    howItWorks: (s: ServiceRef) => `Comment fonctionne ${s.processTitle} ?`,
+    howItWorks: (s: ServiceRef) => `Comment fonctionne ${s.processTitle}\u00a0?`,
     questions: "Questions ?",
   },
   commune: {
