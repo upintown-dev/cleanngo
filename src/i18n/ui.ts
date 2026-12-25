@@ -43,7 +43,7 @@ const fr = {
     rights: "Tous droits réservés.",
     privacy: "Politique de confidentialité",
     legal: "Mentions légales",
-    designedBy: "Conçu par upintown",
+    siteBy: "Site par",
   },
   social: {
     instagram: "CleanNgo sur Instagram",
@@ -410,7 +410,7 @@ const nl: UIStrings = {
     rights: "Alle rechten voorbehouden.",
     privacy: "Privacybeleid",
     legal: "Juridische informatie",
-    designedBy: "Ontworpen door upintown",
+    siteBy: "Website door",
   },
   social: {
     instagram: "CleanNgo op Instagram",
@@ -772,7 +772,7 @@ const en: UIStrings = {
     rights: "All rights reserved.",
     privacy: "Privacy policy",
     legal: "Legal notice",
-    designedBy: "Designed by upintown",
+    siteBy: "Website by",
   },
   social: {
     instagram: "CleanNgo on Instagram",
