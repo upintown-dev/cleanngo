@@ -1,5 +1,6 @@
 ---
 import Container from "@components/ui/Container.astro";
+import UpInTownCredit from "./UpInTownCredit.astro";
 import SocialLinks from "@components/ui/SocialLinks.astro";
 import Button from "@components/ui/Button.astro";
 import LanguageSwitcher from "@components/ui/LanguageSwitcher.astro";
@@ -247,7 +248,9 @@ const stats = [
         <p class="text-sm text-(--color-surface)/65">
           © {year} CleanNgo. {t.rights}
         </p>
-        <div class="flex items-center gap-6 text-sm text-(--color-surface)/65">
+        <div
+          class="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-sm text-(--color-surface)/65"
+        >
           <a
             href={pagePath("privacy", locale)}
             class="transition-colors duration-200 hover:text-(--color-accent)"
@@ -260,15 +263,7 @@ const stats = [
           >
             {t.legal}
           </a>
-          <span class="text-(--color-surface)/40">·</span>
-          <a
-            href="https://upintown.dev"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="transition-colors duration-200 hover:text-(--color-accent)"
-          >
-            {t.designedBy}
-          </a>
+          <UpInTownCredit label={t.siteBy} />
         </div>
       </div>
       <div class="flex justify-center px-8 pb-6 md:px-14">
