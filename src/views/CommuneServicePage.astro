@@ -139,7 +139,7 @@ const heroPreloadType = "image/webp";
     <div class="mx-auto flex max-w-4xl flex-col items-center gap-8 text-center">
       <h1
         data-reveal="words"
-        class="font-display text-5xl leading-[0.9] font-bold uppercase md:text-7xl lg:text-8xl"
+        class="font-display text-[min(3rem,10.4vw)] leading-[0.9] font-bold uppercase md:text-7xl lg:text-8xl"
       >
         {content.h1}
       </h1>
@@ -223,7 +223,7 @@ const heroPreloadType = "image/webp";
             <SectionLabel text={tc.includedLabel} bg="bg-(--color-background)" />
             <h2
               data-reveal="words"
-              class="font-display m-0 text-5xl leading-[0.9] font-bold uppercase lg:text-6xl"
+              class="font-display m-0 text-[min(3rem,11.5vw)] leading-[0.9] font-bold uppercase lg:text-6xl"
             >
               {tc.inCommune(commune.name)}
             </h2>
@@ -263,7 +263,7 @@ const heroPreloadType = "image/webp";
         <SectionLabel text={tc.processLabel} />
         <h2
           data-reveal="words"
-          class="font-display m-0 text-5xl leading-[0.9] font-bold uppercase lg:text-6xl"
+          class="font-display m-0 text-[min(3rem,11.5vw)] leading-[0.9] font-bold uppercase lg:text-6xl"
         >
           {tc.processTitle(service, commune.name)}
         </h2>
@@ -279,7 +279,7 @@ const heroPreloadType = "image/webp";
                 {step.step}
               </span>
               <div class="flex flex-col gap-4">
-                <h3 class="font-display m-0 text-5xl font-bold text-(--color-text-primary) lg:text-7xl">
+                <h3 class="font-display m-0 text-[min(3rem,8vw)] leading-none font-bold text-(--color-text-primary) lg:text-7xl">
                   {step.title}
                 </h3>
                 <p class="m-0 text-lg leading-relaxed text-(--color-text-primary)/60">
@@ -298,7 +298,7 @@ const heroPreloadType = "image/webp";
         <SectionLabel text={tc.testimonialsLabel} bg="bg-(--color-surface-secondary)" />
         <h2
           data-reveal="words"
-          class="font-display m-0 text-5xl leading-[0.9] font-bold uppercase lg:text-6xl"
+          class="font-display m-0 text-[min(3rem,11.5vw)] leading-[0.9] font-bold uppercase lg:text-6xl"
         >
           {tc.testimonialsTitle}
         </h2>
@@ -368,7 +368,7 @@ const heroPreloadType = "image/webp";
         <SectionLabel text={tc.neighborsLabel} bg="bg-(--color-background)" />
         <h2
           data-reveal="words"
-          class="font-display m-0 text-5xl leading-[0.9] font-bold uppercase lg:text-6xl"
+          class="font-display m-0 text-[min(3rem,11.5vw)] leading-[0.9] font-bold uppercase lg:text-6xl"
         >
           {tc.neighborsTitle(commune.name)}
         </h2>
