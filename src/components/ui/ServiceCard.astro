@@ -15,7 +15,7 @@ const t = useTranslations(getLocaleFromUrl(Astro.url)).serviceCard;
 const isReversed = index % 2 !== 0;
 ---
 
-<li data-service-card data-reversed={isReversed ? "true" : "false"}>
+<li data-service-card data-reversed={isReversed ? "true" : "false"} class="overflow-x-clip">
   <article
     class:list={[
       "group relative flex flex-col gap-5 md:gap-6",
