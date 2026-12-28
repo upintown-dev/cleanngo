@@ -275,19 +275,22 @@ We work with professional building managers, volunteer syndics and co-owners in 
   },
   "nettoyage-post-travaux": {
     name: "After-builders cleaning",
+    h1: "After-builders and renovation cleaning in Brussels",
     processTitle: "our after-builders cleaning",
-    metaTitle: "After-builders cleaning in Brussels: building & renovation | CleanNgo",
+    metaTitle: "After-builders & renovation cleaning in Brussels | CleanNgo",
     description:
       "After renovation or building work, fine dust and residue get everywhere. Our after-builders cleaning service removes plaster, silicone, glue, paint and debris from every surface: floors, windows, switches, skirting boards and suspended ceilings. You get back a space that is ready to live in or hand over, with no marks or residue.",
     metaDescription:
-      "After-builders cleaning in Brussels and the surrounding area. Plaster, silicone and paint removed from every surface. Space ready to live in. Free quote.",
+      "Cleaning after renovation in Brussels and the surrounding area: plaster dust, silicone, paint and windows. House, flat or shop. Free quote.",
     quote:
       "After building work, dust settles everywhere, even where you never look. We take care of it, and you get back a space that's ready to live in.",
     editorial: `After renovation or building work, construction dust finds its way into unlikely places: behind sockets, in ventilation ducts, on top of doors, in window tracks. What you can see is only part of the problem: fine particles of plaster and sanding dust settle everywhere and keep getting stirred back into the air for days if they aren't vacuumed up properly.
 
 After-builders cleaning calls for equipment you won't find in an ordinary household: industrial vacuums with HEPA filters to capture plaster residue and fine dust, specialist scrapers to remove silicone and paint splashes from glass and tiles, and products suited to new finishes. Using a standard household vacuum on construction dust often just spreads the particles around the room instead of removing them.
 
-We step in at the end of the job across Brussels and the surrounding area (house, flat and commercial renovations) and hand you back a clean space with no residue, ready to move into or to hand over to the end client.`,
+Windows and frames are part of the job: labels, silicone marks and paint splashes come off by hand, using tools suited to glass. That is often where finished building work shows the most.
+
+We handle cleaning after renovation across Brussels and the surrounding area, for homeowners and contractors alike (houses, flats, commercial premises), and hand you back a clean space with no residue, ready to move into or to hand over to the end client.`,
     features: [
       "Removal of fine construction dust",
       "Windows and frames cleaned",
@@ -297,6 +300,16 @@ We step in at the end of the job across Brussels and the surrounding area (house
       "Space handed over ready to live in",
     ],
     faqItems: [
+      {
+        question: "How much does after-builders cleaning cost in Brussels?",
+        answer:
+          "The price depends on the surface area, the type of work, the amount of dust and stuck-on residue, the number of windows and access. Send us a few photos and the surface area, and you'll get a free quote with no obligation.",
+      },
+      {
+        question: "What should be ready before you arrive?",
+        answer:
+          "Ideally the works are finished, bulky waste has been removed, and water and electricity are available. We bring the equipment and products.",
+      },
       {
         question: "What kind of building residue do you remove?",
         answer:

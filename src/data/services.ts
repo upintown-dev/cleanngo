@@ -325,12 +325,13 @@ Nous travaillons avec les syndics professionnels, les syndics bénévoles et les
   },
   {
     name: "Nettoyage post-travaux",
-    processTitle: "notre nettoyage post-travaux",
-    metaTitle: "Nettoyage après travaux à Bruxelles : chantier & rénovation | CleanNgo",
+    h1: "Nettoyage après travaux et fin de chantier à Bruxelles",
+    processTitle: "notre nettoyage après travaux",
+    metaTitle: "Nettoyage après travaux et chantier à Bruxelles | CleanNgo",
     description:
-      "Après un chantier de rénovation ou de construction, les poussières fines et résidus s'accumulent partout. Notre service de nettoyage post-travaux élimine plâtre, silicone, colle, peinture et débris sur chaque surface : sols, fenêtres, interrupteurs, plinthes et faux-plafonds. Vous récupérez un espace prêt à habiter ou à livrer, sans traces ni résidus.",
+      "Après un chantier de rénovation ou de construction, les poussières fines et résidus s'accumulent partout. Notre nettoyage après chantier élimine plâtre, silicone, colle, peinture et débris sur chaque surface : sols, fenêtres, interrupteurs, plinthes et faux-plafonds. Vous récupérez un espace prêt à habiter ou à livrer, sans traces ni résidus.",
     metaDescription:
-      "Nettoyage après travaux à Bruxelles et périphérie. Élimination plâtre, silicone, peinture sur toutes surfaces. Espace livré prêt à habiter. Devis gratuit.",
+      "Nettoyage de fin de chantier à Bruxelles et périphérie : poussière de plâtre, silicone, peinture et vitres. Maison, appartement ou commerce. Devis gratuit.",
     href: "/services/nettoyage-post-travaux",
     image: serviceImageAssets.postWork,
     imagePosition: "50% 40%",
@@ -341,7 +342,9 @@ Nous travaillons avec les syndics professionnels, les syndics bénévoles et les
 
 Le nettoyage après travaux exige un outillage que l'on ne trouve pas dans un ménage ordinaire : aspirateurs industriels avec filtre HEPA pour capturer les résidus de plâtre et les poussières fines, grattoirs spécifiques pour éliminer les projections de silicone et de peinture sur les vitrages ou les carrelages, produits adaptés aux finitions neuves. Utiliser un aspirateur domestique standard sur une poussière de chantier finit souvent par redistribuer les particules dans la pièce plutôt que de les éliminer.
 
-Nous intervenons en fin de chantier à Bruxelles et dans toute la périphérie (rénovations de maisons, appartements, locaux commerciaux) et vous restituons un espace propre, sans trace de résidus, prêt à être habité ou livré au client final.`,
+Les vitres et les châssis font partie du travail : étiquettes, traces de silicone et éclaboussures de peinture partent à la main, avec des outils adaptés au verre. C'est souvent là qu'un chantier terminé se voit le plus.
+
+Nous assurons le nettoyage de fin de chantier à Bruxelles et dans toute la périphérie, pour les particuliers comme pour les entrepreneurs (maisons, appartements, locaux commerciaux), et vous restituons un espace propre, sans trace de résidus, prêt à être habité ou livré au client final.`,
     features: [
       "Élimination des poussières fines de chantier",
       "Nettoyage des vitres et huisseries",
@@ -351,6 +354,16 @@ Nous intervenons en fin de chantier à Bruxelles et dans toute la périphérie (
       "Livraison d'un espace prêt à habiter",
     ],
     faqItems: [
+      {
+        question: "Quel est le prix d'un nettoyage après travaux à Bruxelles ?",
+        answer:
+          "Le prix dépend de la surface, du type de travaux, de la quantité de poussière et de résidus collés, du nombre de vitres et de l'accès. Envoyez-nous quelques photos et la surface : vous recevez un devis gratuit et sans engagement.",
+      },
+      {
+        question: "Que faut-il prévoir avant votre passage ?",
+        answer:
+          "Le mieux est que les travaux soient terminés, que les gros déchets soient évacués et que l'eau et l'électricité soient disponibles. Nous apportons le matériel et les produits.",
+      },
       {
         question: "Quels types de résidus de chantier éliminez-vous ?",
         answer:
@@ -362,7 +375,7 @@ Nous intervenons en fin de chantier à Bruxelles et dans toute la périphérie (
           "Nous intervenons principalement en fin de chantier, une fois les travaux terminés. Pour les grands projets en plusieurs phases, nous pouvons organiser des interventions intermédiaires sur demande.",
       },
       {
-        question: "Puis-je combiner un nettoyage post-travaux et un grand nettoyage ?",
+        question: "Puis-je combiner un nettoyage après chantier et un grand nettoyage ?",
         answer:
           "Oui, et c'est souvent recommandé. Après l'élimination des résidus de chantier, un grand nettoyage complémentaire assure une remise à neuf totale de votre espace. Contactez-nous pour un devis combiné.",
       },

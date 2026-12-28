@@ -275,19 +275,22 @@ We werken met professionele syndici, vrijwillige syndici en mede-eigenaars in Br
   },
   "nettoyage-post-travaux": {
     name: "Bouwschoonmaak",
+    h1: "Schoonmaak na verbouwing en renovatie in Brussel",
     processTitle: "onze bouwschoonmaak",
-    metaTitle: "Schoonmaak na verbouwing in Brussel: bouw & renovatie | CleanNgo",
+    metaTitle: "Schoonmaak na verbouwing of renovatie in Brussel | CleanNgo",
     description:
       "Na een renovatie of nieuwbouw ligt overal fijn stof en afval. Onze bouwschoonmaak verwijdert gips, silicone, lijm, verf en puin van elk oppervlak: vloeren, ramen, schakelaars, plinten en verlaagde plafonds. U krijgt een ruimte terug die klaar is om in te wonen of op te leveren, zonder sporen of resten.",
     metaDescription:
-      "Schoonmaak na verbouwing in Brussel en de rand. Gips, silicone en verf verwijderd van alle oppervlakken. Ruimte klaar om in te wonen. Gratis offerte.",
+      "Schoonmaak na renovatie in Brussel en de rand: gipsstof, silicone, verf en ramen. Huis, appartement of handelszaak. Gratis offerte.",
     quote:
       "Na de werken nestelt het stof zich overal, ook waar u nooit kijkt. Wij nemen het over, u krijgt een ruimte terug die klaar is om in te leven.",
     editorial: `Na een renovatie of nieuwbouw dringt werfstof door tot op de vreemdste plaatsen: achter stopcontacten, in ventilatiekanalen, op deurkaders, in raamgeleiders. Wat u met het blote oog ziet, is maar een deel van het probleem: de fijne deeltjes van gips of schuurwerk zetten zich overal af en komen dagenlang opnieuw in de lucht als ze niet goed worden opgezogen.
 
 Schoonmaak na verbouwing vraagt materiaal dat u in een gewoon huishouden niet vindt: industriële stofzuigers met HEPA-filter om gipsresten en fijn stof op te vangen, speciale schrapers om silicone- en verfspatten van glas of tegels te halen, producten die geschikt zijn voor nieuwe afwerkingen. Een gewone huishoudstofzuiger op werfstof verspreidt de deeltjes vaak opnieuw in de kamer in plaats van ze te verwijderen.
 
-We komen langs op het einde van de werf in Brussel en de hele rand (renovaties van huizen, appartementen, handelsruimtes) en leveren u een propere ruimte op, zonder resten, klaar om bewoond of aan de eindklant opgeleverd te worden.`,
+Ramen en raamkaders horen erbij: etiketten, siliconesporen en verfspatten verwijderen we met de hand, met gereedschap dat geschikt is voor glas. Net daar ziet u vaak het best dat er gewerkt is.
+
+We verzorgen de schoonmaak op het einde van de werf in Brussel en de hele rand, voor particulieren en aannemers (huizen, appartementen, handelsruimtes), en leveren u een propere ruimte op, zonder resten, klaar om bewoond of aan de eindklant opgeleverd te worden.`,
     features: [
       "Verwijderen van fijn werfstof",
       "Reiniging van ramen en schrijnwerk",
@@ -297,6 +300,16 @@ We komen langs op het einde van de werf in Brussel en de hele rand (renovaties v
       "Oplevering van een ruimte klaar om in te wonen",
     ],
     faqItems: [
+      {
+        question: "Wat kost een schoonmaak na verbouwing in Brussel?",
+        answer:
+          "De prijs hangt af van de oppervlakte, het soort werken, de hoeveelheid stof en vastzittende resten, het aantal ramen en de bereikbaarheid. Stuur ons enkele foto's en de oppervlakte: u krijgt een gratis en vrijblijvende offerte.",
+      },
+      {
+        question: "Wat moet er klaar zijn voor jullie langskomen?",
+        answer:
+          "Het best zijn de werken afgerond, is het grof afval weg en zijn er water en elektriciteit. Wij brengen het materiaal en de producten mee.",
+      },
       {
         question: "Welke werfresten verwijderen jullie?",
         answer:
